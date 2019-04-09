@@ -88,6 +88,16 @@ Visualizing Git Concepts with D3
 
 https://github.com/dictcp/awesome-git
 
+推送到远程仓库
+当你想分享你的项目时，必须将其推送到上游。 这个命令很简单：git push [remote-name] [branch-name]。 当你想要将 master 分支推送到 origin 服务器时（再次说明，克隆时通常会自动帮你设置好那两个名字），那么运行这个命令就可以将你所做的备份到服务器：
+
+$ git push origin master
+只有当你有所克隆服务器的写入权限，并且之前没有人推送过时，这条命令才能生效。 当你和其他人在同一时间克隆，他们先推送到上游然后你再推送到上游，你的推送就会毫无疑问地被拒绝。 你必须先将他们的工作拉取下来并将其合并进你的工作后才能推送。 阅读 Git 分支 了解如何推送到远程仓库服务器的详细信息。
+
+查看[remote-name] ，[branch-name]名字命令：
+$ git remote -v
+$ git branch -v
+
 
 
 
